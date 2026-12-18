@@ -16,18 +16,6 @@ Give it a topic. It decides whether research is needed, plans the outline, write
 
 ---
 
-## 📸 Demo
-
-<div align="center">
-
-![Blog Writing Agent UI](assets/demo.png)
-
-*Generating a December 2026 news roundup: the plan, evidence, Markdown preview, images and logs each get their own tab.*
-
-</div>
-
----
-
 ## ✨ Features
 
 - **🧭 Smart routing:** a router node decides whether the topic needs web research before any writing starts.
