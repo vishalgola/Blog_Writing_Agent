@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 <div align="center">
 
 # ✍️ Blog Writing Agent
@@ -225,5 +224,4 @@ B.Tech, Robotics & Artificial Intelligence, JC Bose University of Science & Tech
 
 </div>
 =======
-# Blog_Writing_Agent
->>>>>>> d29a50e4653fb64138ec8693565d54a092d5104b
+
